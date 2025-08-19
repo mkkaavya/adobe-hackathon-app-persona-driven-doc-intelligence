@@ -1,0 +1,21 @@
+fastapi==0.112.0
+uvicorn[standard]==0.30.3
+python-multipart==0.0.9
+pydantic==2.7.4
+
+# PDF + NLP
+pdfplumber==0.11.4
+PyMuPDF==1.24.9
+spacy==3.7.5
+en-core-web-sm==3.7.1 ; sys_platform != 'win32'  # optional; see note below
+nltk==3.9.1
+scikit-learn==1.5.1
+joblib==1.4.2
+
+# Google
+google-genai==0.3.0     # new official SDK (import style: from google import genai)
+
+# Utils
+python-dotenv==1.0.1
+
+gtts==2.3.1
